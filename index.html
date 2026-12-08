@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración de Redes</title>
+</head>
+<body>
+
+<main class="contenedor-principal">
+    <section class="portada">
+        <h3>INSTITUTO TECNOLÓGICO NACIONAL DE MÉXICO</h3>
+
+        <img src="img/logo.png" alt="Logo ITSAL" class="logo-principal">
+
+        <h2>INSTITUTO TECNOLÓGICO DE SALINA CRUZ</h2>
+        <h3>Asignatura: Administración de Redes</h3>
+        <p>Docente: Dra. Susana Mónica Román Nájera</p>
+
+        <div class="botones-portada">
+            <a href="registro.php" class="boton">Registrarse</a>
+            <a href="login.php" class="boton">Acceder</a>
+        </div>
+    </section>
+</main>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+/* Contenedor principal */
+.contenedor-principal {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6px;
+}
+
+/* Portada */
+.portada {
+    width: 100%;
+    max-width: none;
+    min-height: 95vh;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    gap: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+}
+
+/* Títulos */
+.portada h3 {
+    font-size: clamp(22px, 2vw, 30px);
+    font-weight: bold;
+}
+
+.portada h2 {
+    font-size: clamp(25px, 2.3vw, 36px);
+    font-weight: bold;
+}
+
+.portada p {
+    font-size: clamp(21px, 1.8vw, 29px);
+    font-weight: bold;
+}
+
+/* Logo */
+.logo-principal {
+    width: 600px;
+    max-width: 45%;
+    height: auto;
+    object-fit: contain;
+    margin: 5px 0;
+}
+
+/* Botones */
+.botones-portada {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 15px;
+}
+
+.boton {
+    background-color: #6486c5;
+    color: #000000;
+    text-decoration: none;
+    padding: 17px 45px;
+    font-size: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #cca5e9;
+    transform: scale(1.05);
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .portada {
+        width: 100%;
+        min-height: 90vh;
+        padding: 30px 15px;
+        gap: 15px;
+    }
+
+    .portada h3 {
+        font-size: 19px;
+    }
+
+    .portada h2 {
+        font-size: 21px;
+    }
+
+    .portada p {
+        font-size: 17px;
+    }
+
+    .logo-principal {
+        width: 200px;
+        max-width: 70%;
+    }
+
+    .botones-portada {
+        width: 100%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .boton {
+        width: 80%;
+        text-align: center;
+    }
+}
+  
+</style>
+
+</body>
+</html>
